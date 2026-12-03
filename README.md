@@ -127,6 +127,7 @@
 - [tfimport](https://github.com/coolapso/tfimport) - Tool to automate state imports.
 - [tfautomv](https://github.com/busser/tfautomv) - CLI that automatically generates `moved` blocks and state-move commands for refactoring Terraform/OpenTofu configurations.
 - [terraform-tui](https://github.com/idoavrah/terraform-tui) - Terminal UI for browsing, applying, and managing Terraform/OpenTofu state and plans interactively.
+- [cloud-drift-report](https://github.com/orchesterra/cloud-drift-report) - Read-only CLI that compares OpenTofu/Terraform state and CloudFormation stacks with live AWS, ranks drift by risk, and lists AWS resources not managed by any IaC.
 
 ### Providers
 
