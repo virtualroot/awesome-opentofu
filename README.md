@@ -119,6 +119,7 @@
 - [Checkov](https://github.com/bridgecrewio/checkov) - Static analysis tool that scans Terraform and OpenTofu templates for security and compliance misconfigurations.
 - [KICS](https://github.com/Checkmarx/kics) - Open-source static analysis tool that finds security vulnerabilities and misconfigurations in IaC, including OpenTofu.
 - [Terratest](https://github.com/gruntwork-io/terratest) - Go library that makes writing automated tests for your infrastructure code easier.
+- [tfchecklist](https://www.oreonit.com/terraform-production-checklist/) - Read-only CLI and GitHub Action that checks an OpenTofu or Terraform repository against a 36-point production checklist (state locking, pinned versions, secrets in state), with a file and line for each failure.
 
 ### State
 
