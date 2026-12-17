@@ -128,6 +128,7 @@
 - [tfimport](https://github.com/coolapso/tfimport) - Tool to automate state imports.
 - [tfautomv](https://github.com/busser/tfautomv) - CLI that automatically generates `moved` blocks and state-move commands for refactoring Terraform/OpenTofu configurations.
 - [terraform-tui](https://github.com/idoavrah/terraform-tui) - Terminal UI for browsing, applying, and managing Terraform/OpenTofu state and plans interactively.
+- [TFState Guard](https://github.com/gsailing19/tfstate-guard) - Free, 100% offline JetBrains IDE plugin for inspecting large OpenTofu/Terraform `.tfstate` files with default secret masking, 14 deterministic secret & CIS audit checks, and one-click redacted Markdown/JSON export.
 
 ### Providers
 
