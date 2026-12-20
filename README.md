@@ -140,6 +140,7 @@
 *Alternatives to Terraform Cloud.*
 
 - [Buddy](https://buddy.works) - Hosted CI/CD platform with native OpenTofu and Terraform plan, apply, and drift-detection actions, approval gates, and locked state storage.
+- [Diffplane](https://github.com/diffplane/diffplane) - Open-source, self-hosted approval gate for OpenTofu. Checks each change against OPA, requires two approvers other than the author for the exact commit, applies it in a per-deployment runner on ECS Fargate or EKS and keeps a signed audit trail; can also price plans, check drift and act as the HTTP state backend.
 - [digger](https://github.com/diggerhq/digger) - Open-source IaC orchestration tool. Digger allows you to run IaC in your existing CI pipeline.
 - [Kumoss](https://github.com/InditexTech/kumoss) - Open-source, self-hosted AI assistant that plugs into your existing Git, LLM and identity stack, turning plain-language day-2 requests into plan-validated OpenTofu pull requests with drift reconciled.
 - [Semaphore UI](https://semaphoreui.com/) - Self-hosted web UI and API for scheduling and running Ansible, Terraform/OpenTofu and other DevOps automation tasks.
