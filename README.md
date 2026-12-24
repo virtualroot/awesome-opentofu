@@ -99,6 +99,7 @@
 
 ### CI
 
+- [Crossplane provider-opentofu](https://github.com/upbound/provider-opentofu) - Crossplane provider that runs OpenTofu modules as managed resources from Kubernetes.
 - [Atlantis](https://www.runatlantis.io/) - Automating workflows via pull requests.
 - [Burrito](https://docs.burrito.tf/latest/overview/) - A TACoS (Terraform Automation and Collaboration Software) that works inside Kubernetes.
 - [c3x](https://github.com/c3xdev/c3x) - Cost estimates for OpenTofu code, including `.tofu` files and provider `for_each`, posted as a pull request comment.
