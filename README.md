@@ -99,6 +99,7 @@
 
 ### CI
 
+- [applygate](https://github.com/Flurit/applygate) - Checks saved OpenTofu and Terraform plans for destroyed databases, lost protection and IAM wildcards before apply, and blocks or asks about dangerous `tofu` commands from AI coding agents.
 - [Atlantis](https://www.runatlantis.io/) - Automating workflows via pull requests.
 - [Burrito](https://docs.burrito.tf/latest/overview/) - A TACoS (Terraform Automation and Collaboration Software) that works inside Kubernetes.
 - [c3x](https://github.com/c3xdev/c3x) - Cost estimates for OpenTofu code, including `.tofu` files and provider `for_each`, posted as a pull request comment.
