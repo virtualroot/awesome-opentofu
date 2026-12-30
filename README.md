@@ -20,6 +20,7 @@
 - [Tools](#tools)
   - [Environment managers](#environment-managers)
   - [Wrappers](#wrappers)
+  - [Forks](#forks)
   - [CI](#ci)
   - [Tests](#tests)
   - [State](#state)
@@ -96,6 +97,12 @@
 - [tfwrapper](https://github.com/claranet/tfwrapper) - Python wrapper that simplifies OpenTofu usage and enforces best practices.
 - [tofunix](https://gitlab.com/TECHNOFAB/tofunix) - Nix flake library and CLI for defining and applying OpenTofu infrastructure as type-safe Nix expressions.
 - [Terradart](https://github.com/nozomi-koborinai/terradart) - Define infrastructure in Dart, synthesize standard Terraform JSON, and plan or apply with OpenTofu or Terraform.
+
+### Forks
+
+*Projects built on the OpenTofu codebase.*
+
+- [Conn3x](https://conn3x.org) - OpenTofu fork that adds configuration management, so files, packages and services on servers sit in the same plan and state as the cloud resources.
 
 ### CI
 
