@@ -134,6 +134,7 @@
 *Inspect and interact with OpenTofu providers.*
 
 - [tfschema](https://github.com/minamijoyo/tfschema) - Schema inspector for providers.
+- [terraform-provider-onesignal](https://github.com/regulad/terraform-provider-onesignal) - Experimental provider for OneSignal's apps, API keys, segments and templates.
 
 ### Platforms
 
