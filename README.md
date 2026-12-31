@@ -177,6 +177,7 @@
 - [tfupdate](https://github.com/minamijoyo/tfupdate) - Update version constraints in your Terraform / OpenTofu configurations.
 - [bare-devcontainer/templates](https://github.com/bare-devcontainer/templates/tree/main/src/opentofu) - Security-focused Terraform dev container with terraform-ls and rebuild-friendly caching. The base image is available at [bare-devcontainer/images](https://github.com/bare-devcontainer/images/tree/main/src/opentofu).
 - [TerraVision](https://github.com/patrickchugh/terravision) - Generate cloud architecture diagrams with official AWS, Azure and GCP icons from OpenTofu or Terraform code.
+- [license-as-of](https://github.com/jarbaslabs/license-as-of) - Check which license an OpenTofu, Terraform, provider or module GitHub repo had at a given tag, quoting its LICENSE file and any BUSL-1.1 Change Date. Web page, keyless API, MCP server and GitHub Action.
 
 ## Learning
 
