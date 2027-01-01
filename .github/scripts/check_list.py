@@ -21,6 +21,8 @@ HEADING = re.compile(r"^(#{2,6})\s+(.+?)\s*(<!--.*-->)?\s*$")
 ENTRY = re.compile(r"^- \[(?P<name>[^\]]+)\]\((?P<url>[^)\s]+)\)(?P<rest>.*)$")
 # Trailing markers (e.g. emoji such as 💲) allowed after the final period.
 TRAILING_MARKERS = re.compile(r"[\s☀-➿\U0001f000-\U0001faff️]+$")
+# Markers (e.g. the 💲 commercial marker) allowed between the link and " - ".
+LEADING_MARKERS = re.compile(r"^[ ☀-➿\U0001f000-\U0001faff️]+(?= - )")
 
 
 def normalize_url(url):
@@ -77,6 +79,7 @@ def check(path):
         else:
             seen[norm] = lineno
 
+        rest = LEADING_MARKERS.sub("", rest)
         if rest.startswith(" - "):
             description = TRAILING_MARKERS.sub("", rest[3:])
             if not description.endswith("."):
