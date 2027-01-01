@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-file MD041 -->
 ## What this adds
 
 <!-- Project name, section, and a short note on what it does. -->
