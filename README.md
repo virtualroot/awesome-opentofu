@@ -36,12 +36,21 @@
 ## Official
 
 - [OpenTofu repository](https://github.com/opentofu/opentofu) 🎉
+- [Documentation](https://opentofu.org/docs/)
+- [Installation](https://opentofu.org/docs/intro/install/)
+- [Releases](https://github.com/opentofu/opentofu/releases)
 - [Fork announcement](https://opentofu.org/announcement)
+- [Blog](https://opentofu.org/blog/)
 - [Registry](https://github.com/opentofu/registry)
+- [Registry search](https://search.opentofu.org/)
 - [Registry MCP Server](https://github.com/opentofu/opentofu-mcp-server#opentofu-mcp-server)
 - [Weekly updates](https://github.com/opentofu/opentofu/discussions/categories/weekly-updates)
 - [Office hours](https://www.youtube.com/watch?v=aEoMzUza6Ok&list=PLnVotLM2QsyhCc1_8PA7fbVF-ixt4_XAY)
+- [Milestones](https://github.com/opentofu/opentofu/milestones)
+- [RFCs](https://github.com/opentofu/opentofu/tree/main/rfc)
 - [Technical Steering Committee updates](https://github.com/opentofu/org/tree/main/TSC)
+- [CNCF project page](https://www.cncf.io/projects/opentofu/)
+- [Security policy](https://github.com/opentofu/opentofu/security/policy)
 
 ## Community
 
@@ -51,6 +60,7 @@
 - [OpenTofu LinkedIn](https://www.linkedin.com/company/opentofuorg/)
 - [OpenTofu Slack](https://opentofu.org/slack)
 - [OpenTofu X (Twitter)](https://x.com/opentofuorg)
+- [OpenTofu YouTube](https://www.youtube.com/channel/UCgIzfj9QuWL9HHXIXq2A0Ig)
 
 ## Features
 
