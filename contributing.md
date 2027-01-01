@@ -14,6 +14,7 @@ Here is a list of good rules of thumb for inclusion in this awesome list.
 - If you maintain or work on the project, say so in the pull request.
 - Use the following format: `[Library](url) - Description.`
 - Keep descriptions concise, clear and simple, and end them with a period/stop. Describe what the tool does, not its pricing or license.
+- Mark commercial or paid products (hosted services, closed-source tools, paid courses and books) with 💲 after the link: `[Library](url) 💲 - Description.`
 - Keep entries in alphabetical order within each section.
 - New categories, or improvements to the existing ones are also welcome.
 - Proof-read yourself, check your spelling and grammar.
