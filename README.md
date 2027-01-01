@@ -102,7 +102,7 @@
 
 *Projects built on the OpenTofu codebase.*
 
-- [Conn3x](https://conn3x.org) - OpenTofu fork that adds configuration management, so files, packages and services on servers sit in the same plan and state as the cloud resources.
+- [Conn3x](https://conn3x.org) - Manages server configuration over SSH in the same plan and state as cloud resources.
 
 ### CI
 
