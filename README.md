@@ -128,7 +128,7 @@
 - [tfimport](https://github.com/coolapso/tfimport) - Tool to automate state imports.
 - [tfautomv](https://github.com/busser/tfautomv) - CLI that automatically generates `moved` blocks and state-move commands for refactoring Terraform/OpenTofu configurations.
 - [terraform-tui](https://github.com/idoavrah/terraform-tui) - Terminal UI for browsing, applying, and managing Terraform/OpenTofu state and plans interactively.
-- [gh-tofu](https://github.com/vmvarela/gh-tofu) - OpenTofu distribution with Git and OCI remote state backends, installable as a GitHub CLI extension.
+- [gh-tofu](https://github.com/vmvarela/gh-tofu) - Patched OpenTofu build with Git and OCI (GHCR) remote state backends, installable as a GitHub CLI extension.
 
 ### Providers
 
