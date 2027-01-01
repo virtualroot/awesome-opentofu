@@ -18,6 +18,16 @@ Here is a list of good rules of thumb for inclusion in this awesome list.
 - New categories, or improvements to the existing ones are also welcome.
 - Proof-read yourself, check your spelling and grammar.
 
+## What we don't list
+
+### Individual providers and modules
+
+This list doesn't include individual providers or modules. There are thousands of them, and listing them here would turn this list into a catalog that is hard to curate and quickly goes out of date.
+
+The [OpenTofu Registry](https://search.opentofu.org/) is the official place to find providers and modules. If you maintain one, [publish it to the registry](https://github.com/opentofu/registry) so people can use it with a plain `tofu init`.
+
+Tools that work *with* providers or modules, such as schema inspectors, registries or mirrors, are welcome in the [Providers](README.md#providers) and [Registry](README.md#registry) sections.
+
 If in doubt, [open issues](https://github.com/virtualroot/awesome-opentofu/issues).
 
 Thanks to all [contributors](https://github.com/virtualroot/awesome-opentofu/graphs/contributors), you're awesome and wouldn't be possible without you!
