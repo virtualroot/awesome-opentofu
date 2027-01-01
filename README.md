@@ -20,7 +20,7 @@
 - [Tools](#tools)
   - [Environment managers](#environment-managers)
   - [Wrappers](#wrappers)
-  - [Forks](#forks)
+  - [Forks and engines](#forks-and-engines)
   - [CI](#ci)
   - [Tests](#tests)
   - [State](#state)
@@ -101,12 +101,13 @@
 - [tfwrapper](https://github.com/claranet/tfwrapper) - Python wrapper that simplifies OpenTofu usage and enforces best practices.
 - [tofunix](https://gitlab.com/TECHNOFAB/tofunix) - Nix flake library and CLI for defining and applying OpenTofu infrastructure as type-safe Nix expressions.
 
-### Forks
+### Forks and engines
 
-*Projects built on the OpenTofu codebase.*
+*Projects built on the OpenTofu codebase, or separate engines that run OpenTofu configurations.*
 
 - [Conn3x](https://conn3x.org) - Manages server configuration over SSH in the same plan and state as cloud resources.
 - [gh-tofu](https://github.com/vmvarela/gh-tofu) - Patched OpenTofu build with Git and OCI (GHCR) remote state backends, installable as a GitHub CLI extension.
+- [oxid](https://github.com/ops0-ai/oxid) - Engine that runs OpenTofu configurations with the same providers, keeping state in SQLite or PostgreSQL with a lock per resource.
 
 ### CI
 
