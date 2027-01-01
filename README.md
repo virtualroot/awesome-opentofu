@@ -24,7 +24,6 @@
   - [CI](#ci)
   - [Tests](#tests)
   - [State](#state)
-  - [Providers](#providers)
   - [Platforms](#platforms)
   - [Registry](#registry)
   - [Helpers](#helpers)
@@ -149,12 +148,6 @@
 - [tfimport](https://github.com/coolapso/tfimport) - Tool to automate state imports.
 - [tfmigrate](https://github.com/minamijoyo/tfmigrate) - State migration tool.
 
-### Providers
-
-*Inspect and interact with OpenTofu providers.*
-
-- [tfschema](https://github.com/minamijoyo/tfschema) - Schema inspector for providers.
-
 ### Platforms
 
 *Alternatives to Terraform Cloud.*
@@ -202,6 +195,7 @@
 - [Pike](https://github.com/JamesWoolfenden/pike) - Calculates the IAM permissions needed to run your OpenTofu or Terraform code.
 - [terratag](https://github.com/env0/terratag) - CLI tool allowing for tags or labels to be applied across an entire set of OpenTofu/Terraform files.
 - [TerraVision](https://github.com/patrickchugh/terravision) - Generate cloud architecture diagrams with official AWS, Azure and GCP icons from OpenTofu or Terraform code.
+- [tfschema](https://github.com/minamijoyo/tfschema) - Schema inspector for providers.
 - [tfsort](https://github.com/AlexNabokikh/tfsort) - Sorts variables and outputs in OpenTofu and Terraform files, including `.tofu` files.
 - [tfupdate](https://github.com/minamijoyo/tfupdate) - Update version constraints in your Terraform / OpenTofu configurations.
 - [VS Code Extension](https://open-vsx.org/extension/OpenTofu/vscode-opentofu) - Extension for Visual Studio Code with the OpenTofu Language Server adds editing features for OpenTofu files such as syntax highlighting, IntelliSense, code navigation, code formatting, module explorer.
