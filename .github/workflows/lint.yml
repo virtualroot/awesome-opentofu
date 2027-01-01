@@ -35,6 +35,14 @@ jobs:
             README.md
             contributing.md
 
+  list-format:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # Entries sorted A–Z per section, no duplicate URLs, descriptions end with a period
+      - run: python3 .github/scripts/check_list.py README.md
+
   awesome-lint:
     runs-on: ubuntu-latest
     steps:
