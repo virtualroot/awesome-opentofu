@@ -204,6 +204,7 @@
 - [bare-devcontainer/templates](https://github.com/bare-devcontainer/templates/tree/main/src/opentofu) - Security-focused OpenTofu dev container with tofu-ls and a plugin cache volume. The base image is available at [bare-devcontainer/images](https://github.com/bare-devcontainer/images/tree/main/src/opentofu).
 - [Cloudwright](https://github.com/xmpuspus/cloudwright) - AI-assisted tool that turns natural-language or YAML architecture specs into OpenTofu/Terraform configuration, with cost estimates and compliance reports.
 - [OpenTofu Language Server](https://github.com/opentofu/tofu-ls) - The OpenTofu Language Server.
+- [OpsCrew](https://github.com/opscrew-hub/opscrew) - Generates OpenTofu configuration and deployment workflows from an application repository.
 - [Pike](https://github.com/JamesWoolfenden/pike) - Calculates the IAM permissions needed to run your OpenTofu or Terraform code.
 - [terratag](https://github.com/env0/terratag) - CLI tool allowing for tags or labels to be applied across an entire set of OpenTofu/Terraform files.
 - [TerraVision](https://github.com/patrickchugh/terravision) - Generate cloud architecture diagrams with official AWS, Azure and GCP icons from OpenTofu or Terraform code.
